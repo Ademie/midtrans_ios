@@ -1,6 +1,6 @@
 #
 # To learn more about a Podspec see http://guides.cocoapods.org/syntax/podspec.html.
-# Run `pod lib lint midtrans_sdk.podspec` to validate before publishing.
+# Run `pod lib lint midtrans_sdk_ios.podspec` to validate before publishing.
 #
 
 require "yaml"
@@ -12,7 +12,7 @@ Pod::Spec.new do |s|
   s.version          = project.version
   s.summary          = 'A new flutter plugin project.'
   s.description      = project.description
-  s.homepage         = 'http://github.com/tomykho/midtrans_sdk'
+  s.homepage         = 'http://github.com/tomykho/midtrans_sdk_ios'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Tomy Kho' => 'mail@tomykho.dev' }
   s.source           = { :path => '.' }

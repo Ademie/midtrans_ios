@@ -1,4 +1,4 @@
-group 'dev.tomykho.midtrans_sdk'
+group 'dev.tomykho.midtrans_sdk_ios'
 version '1.0'
 
 buildscript {

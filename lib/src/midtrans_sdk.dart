@@ -1,10 +1,12 @@
 import 'dart:async';
 
 import 'package:flutter/services.dart';
-import 'package:midtrans_sdk/midtrans_sdk.dart';
+import 'callbacks.dart';
+import 'models/midtrans_config.dart';
+import 'models/transaction_result.dart';
 
 class MidtransSDK {
-  static const MethodChannel _channel = const MethodChannel('midtrans_sdk');
+  static const MethodChannel _channel = const MethodChannel('midtrans_sdk_ios');
   static MidtransSDK _instance = MidtransSDK._();
 
   TransactionFinishedCallback? _transactionFinishedCallback;

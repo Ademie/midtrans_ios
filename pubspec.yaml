@@ -1,7 +1,7 @@
 name: midtrans_sdk_ios
 description: A Flutter plugin for Midtrans Mobile SDK. Supports iOS and Android.
 version: 0.4.0
-repository: https://github.com/tomykho/midtrans_sdk
+repository: https://github.com/tomykho/midtrans_sdk_ios
 
 environment:
   sdk: ">=3.0.5 <4.0.0"
@@ -30,7 +30,7 @@ flutter:
   plugin:
     platforms:
       android:
-        package: dev.tomykho.midtrans_sdk
+        package: dev.tomykho.midtrans_sdk_ios
         pluginClass: MidtransSdkPlugin
       ios:
         pluginClass: MidtransSdkPlugin
