@@ -8,8 +8,8 @@ A Flutter plugin for [Midtrans Mobile SDK](https://mobile-docs.midtrans.com/). V
 
 ## Supported Platforms
 
-- [x] Android
 - [x] iOS
+- [ ] Android
 - [ ] Web
 
 ## Usage
@@ -20,33 +20,7 @@ To use this plugin, add `midtrans_sdk_ios` as a dependency in your [pubspec.yaml
 
 See the [example](example) directory for a sample about start payment by using snap token which using `midtrans_sdk_ios`.
 
-### Android
 
-Midtrans SDK UIKit requires [Appcompat](https://developer.android.com/jetpack/androidx/releases/appcompat) to open payment UI flow screen.
-
-Open `styles.xml` file and add `AppTheme` style to the file.
-
-```xml
-<style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
-```
-
-Open the `AndroidManifest.xml` file and use `AppTheme` style for your application theme.
-
-```xml
-<manifest>
-  ...
-  <application
-      android:label="midtrans_sdk_ios_example"
-      tools:replace="android:label"
-      android:theme="@style/AppTheme"
-     >
-     ...
-  </application>
-  ...
-</manifest>
-```
-
----
 
 ### MidtransConfig
 

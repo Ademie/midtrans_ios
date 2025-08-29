@@ -8,13 +8,11 @@
 
 ## 0.3.3
 
-- [Android] Change repositories from `jcenter` to `mavenCentral`
-- [Android] Upgrade UIKit to `1.30.1`
 - [iOS] Upgrade MidtransKit to `1.20.1`
 
 ## 0.3.2
 
-- [Android] Use sandbox environment SDK for debug and profile builds.
+- iOS SDK improvements.
 
 ## 0.3.1
 
@@ -34,7 +32,7 @@
 
 ## 0.1.0
 
-- Support for Android.
+- Initial iOS support.
 
 ## 0.0.2
 
